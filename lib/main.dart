@@ -6,6 +6,10 @@ import 'package:flutter_file_dialog/flutter_file_dialog.dart';
 import 'subtitle_service.dart';
 import 'video_info.dart';
 
+const red = Color(0xFFC81024);
+const silver = Color(0xFFC7CBD2);
+const bg = Color(0xFF111216);
+
 void main() => runApp(const OmegaSubApp());
 
 class OmegaSubApp extends StatelessWidget {
@@ -14,18 +18,30 @@ class OmegaSubApp extends StatelessWidget {
   Widget build(BuildContext context) => MaterialApp(
         debugShowCheckedModeBanner: false,
         title: 'OmegaSub — Legendas PT-BR',
-        theme: ThemeData(
-          brightness: Brightness.dark,
-          scaffoldBackgroundColor: const Color(0xff171b25),
-          colorScheme: ColorScheme.fromSeed(
-              seedColor: const Color(0xffdc2f40), brightness: Brightness.dark),
-          useMaterial3: true,
-          filledButtonTheme: FilledButtonThemeData(
-              style: FilledButton.styleFrom(
-                  backgroundColor: const Color(0xff455f91),
-                  foregroundColor: Colors.white,
-                  padding: const EdgeInsets.symmetric(vertical: 18))),
-        ),
+        theme: ThemeData(useMaterial3: true, brightness: Brightness.dark,
+          scaffoldBackgroundColor: bg, colorScheme: ColorScheme.fromSeed(seedColor: red, brightness: Brightness.dark).copyWith(
+            primary: red, onPrimary: Colors.white,
+            primaryContainer: const Color(0xFF710B19), onPrimaryContainer: Colors.white,
+            secondary: red, onSecondary: Colors.white,
+            surface: bg, onSurface: silver,
+            surfaceContainer: const Color(0xFF1C1D22),
+            surfaceContainerHigh: const Color(0xFF25262B),
+            onSurfaceVariant: silver,
+          ),
+          filledButtonTheme: FilledButtonThemeData(style: FilledButton.styleFrom(
+            backgroundColor: red, foregroundColor: Colors.white,
+            disabledBackgroundColor: const Color(0xFF55202A),
+            disabledForegroundColor: const Color(0xFFBBA9AC),
+            padding: const EdgeInsets.symmetric(vertical: 18),
+          )),
+          appBarTheme: const AppBarTheme(backgroundColor: bg, foregroundColor: silver),
+          bottomSheetTheme: const BottomSheetThemeData(backgroundColor: Color(0xFF1C1D22), modalBackgroundColor: Color(0xFF1C1D22)),
+          dialogTheme: const DialogThemeData(backgroundColor: Color(0xFF1C1D22)),
+          drawerTheme: const DrawerThemeData(backgroundColor: Color(0xFF17181D), surfaceTintColor: Colors.transparent),
+          textButtonTheme: TextButtonThemeData(style: TextButton.styleFrom(foregroundColor: red)),
+          outlinedButtonTheme: OutlinedButtonThemeData(style: OutlinedButton.styleFrom(foregroundColor: red, side: const BorderSide(color: red))),
+          cardTheme: CardThemeData(color: const Color(0xFF22252D)),
+          inputDecorationTheme: const InputDecorationTheme(border: OutlineInputBorder())),
         home: const OmegaHome(),
       );
 }
@@ -187,7 +203,7 @@ class _OmegaHomeState extends State<OmegaHome> {
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(
             title: const Text('OmegaSub'),
-            backgroundColor: const Color(0xff171b25)),
+            backgroundColor: bg),
         body: SafeArea(
           child: ListView(
             padding: const EdgeInsets.all(18),
@@ -203,7 +219,7 @@ class _OmegaHomeState extends State<OmegaHome> {
               const SizedBox(height: 5),
               const Center(
                   child: Text('Android · Simples, rápido e sem cadastro',
-                      style: TextStyle(color: Colors.white70))),
+                      style: TextStyle(color: silver))),
               const SizedBox(height: 24),
               FilledButton.icon(
                   onPressed: busy || pickingVideo ? null : pickVideo,
@@ -214,7 +230,7 @@ class _OmegaHomeState extends State<OmegaHome> {
                 const LinearProgressIndicator(),
                 const SizedBox(height: 5),
                 const Text('Carregando seletor de vídeos... Aguarde.',
-                    style: TextStyle(color: Colors.white70)),
+                    style: TextStyle(color: silver)),
               ],
               const SizedBox(height: 12),
               Text(video == null
@@ -224,7 +240,7 @@ class _OmegaHomeState extends State<OmegaHome> {
                 const SizedBox(height: 12),
                 Text(
                     'Identificado: ${video!.title}${video!.year == null ? '' : ' (${video!.year})'}${video!.isEpisode ? ' · S${video!.season}E${video!.episode}' : ''}',
-                    style: const TextStyle(color: Colors.white70)),
+                    style: const TextStyle(color: silver)),
               ],
               const SizedBox(height: 20),
               const Text('Modo:',
@@ -268,7 +284,7 @@ class _OmegaHomeState extends State<OmegaHome> {
               const SizedBox(height: 14),
               if (busy) const LinearProgressIndicator(),
               const SizedBox(height: 8),
-              Text(status, style: const TextStyle(color: Colors.white70)),
+              Text(status, style: const TextStyle(color: silver)),
               const SizedBox(height: 22),
               const Text('Resultados',
                   style: TextStyle(fontSize: 21, fontWeight: FontWeight.bold)),

@@ -27,5 +27,5 @@ flutter_launcher_icons:
   android: true
   ios: false
   image_path: assets/images/omegasub.png
-  adaptive_icon_background: '#171b25'
+  adaptive_icon_background: '#111216'
   adaptive_icon_foreground: assets/images/omegasub.png
