@@ -10,9 +10,9 @@
 [![Android](https://img.shields.io/badge/Android-APK-3DDC84?style=for-the-badge&logo=android&logoColor=white)](https://github.com/JulianoHOmega/OmegaSub-Android/releases)
 [![Licença MIT](https://img.shields.io/badge/licen%C3%A7a-MIT-2563eb?style=for-the-badge)](LICENSE)
 
-**[⬇️ BAIXAR OMEGASUB ANDROID v1.0](https://github.com/JulianoHOmega/OmegaSub-Android/releases/download/v1.0/OmegaSub-Android.zip)**
+**[⬇️ BAIXAR OMEGASUB ANDROID](https://github.com/JulianoHOmega/OmegaSubAndroid/releases/tag/v1.0p)**
 
-[Releases](https://github.com/JulianoHOmega/OmegaSub-Android/releases) · [Reportar problema](https://github.com/JulianoHOmega/OmegaSub-Android/issues) · [Contribuir](CONTRIBUTING.md)
+[Releases](https://github.com/JulianoHOmega/OmegaSubAndroid/releases/tag/v1.0) · [Reportar problema](https://github.com/JulianoHOmega/OmegaSubAndroid/issues) · [Contribuir](CONTRIBUTING.md)
 
 </div>
 
@@ -37,7 +37,7 @@ O **OmegaSub Android** ajuda você a encontrar e baixar legendas **PT-BR** para 
 
 ## 📥 Download e instalação
 
-1. Acesse o **[download da versão v1.0](https://github.com/JulianoHOmega/OmegaSub-Android/releases/download/v1.0/OmegaSub-Android.zip)**.
+1. Acesse o **[download da versão](https://github.com/JulianoHOmega/OmegaSubAndroid/releases/download/v1.0/OmegaSubAndroid.zip)**.
 2. Extraia o arquivo ZIP e localize o APK incluído no pacote.
 3. Abra o APK no celular e autorize a instalação de aplicativos dessa origem, caso o Android solicite.
 4. Abra o **OmegaSub** e selecione um vídeo.
