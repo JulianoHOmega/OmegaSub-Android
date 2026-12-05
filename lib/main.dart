@@ -17,7 +17,7 @@ class OmegaSubApp extends StatelessWidget {
   @override
   Widget build(BuildContext context) => MaterialApp(
         debugShowCheckedModeBanner: false,
-        title: 'OmegaSub — Legendas PT-BR',
+        title: 'OmegaSub',
         theme: ThemeData(useMaterial3: true, brightness: Brightness.dark,
           scaffoldBackgroundColor: bg, colorScheme: ColorScheme.fromSeed(seedColor: red, brightness: Brightness.dark).copyWith(
             primary: red, onPrimary: Colors.white,
@@ -202,7 +202,11 @@ class _OmegaHomeState extends State<OmegaHome> {
   @override
   Widget build(BuildContext context) => Scaffold(
         appBar: AppBar(
-            title: const Text('OmegaSub'),
+            title: const Row(mainAxisSize: MainAxisSize.min, children: [
+              Text('Ω', style: TextStyle(color: red, fontSize: 32, fontWeight: FontWeight.bold)),
+              SizedBox(width: 10),
+              Text('OmegaSub'),
+            ]),
             backgroundColor: bg),
         body: SafeArea(
           child: ListView(
@@ -213,7 +217,7 @@ class _OmegaHomeState extends State<OmegaHome> {
                       height: 112, width: 112)),
               const SizedBox(height: 12),
               const Center(
-                  child: Text('OmegaSub · Legendas PT-BR',
+                  child: Text('OmegaSub',
                       textAlign: TextAlign.center,
                       style: TextStyle(fontSize: 23, fontWeight: FontWeight.bold))),
               const SizedBox(height: 5),
