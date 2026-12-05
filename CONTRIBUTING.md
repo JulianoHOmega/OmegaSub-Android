@@ -4,13 +4,13 @@ Obrigado por querer melhorar o **OmegaSub Android**! O objetivo é manter o apli
 
 ## Antes de começar
 
-- Confira as [issues existentes](https://github.com/JulianoHOmega/OmegaSub-Android/issues) para evitar trabalhos duplicados.
+- Confira as [issues existentes](https://github.com/JulianoHOmega/OmegaSubAndroid/issues) para evitar trabalhos duplicados.
 - Para alterações maiores, abra uma issue descrevendo a proposta antes de implementar.
 - Respeite as licenças das dependências e não inclua arquivos de legendas, filmes ou outros conteúdos protegidos sem autorização.
 
 ## 🐛 Como reportar um problema
 
-Abra uma [nova issue](https://github.com/JulianoHOmega/OmegaSub-Android/issues/new) com:
+Abra uma [nova issue](https://github.com/JulianoHOmega/OmegaSubAndroid/issues) com:
 
 1. Modelo do celular e versão do Android.
 2. Versão do OmegaSub instalada.
